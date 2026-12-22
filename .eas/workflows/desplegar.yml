@@ -28,6 +28,8 @@ jobs:
     params:
       platform: ios
       profile: preview
+      # Añade a la app los iPhone nuevos registrados en Expo (usa la clave de App Store Connect del proyecto)
+      refresh_ad_hoc_provisioning_profile: true
   publish_ios_update:
     name: Enviar actualización por el aire
     needs: [get_ios_build]

@@ -1,0 +1,15 @@
+# Compila una app nueva a mano (botón «Run workflow» en Expo), por ejemplo al cambiar de iPhone.
+# Antes de compilar, actualiza el permiso de Apple con todos los iPhone registrados en Expo.
+name: Compilar app para todos los iPhone
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build_ios:
+    name: Compilar app nueva
+    type: build
+    params:
+      platform: ios
+      profile: preview
+      refresh_ad_hoc_provisioning_profile: true
