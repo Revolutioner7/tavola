@@ -13,3 +13,7 @@ jobs:
       platform: ios
       profile: preview
       refresh_ad_hoc_provisioning_profile: true
+    env:
+      # Equipo de Apple de Rodrigo (no es secreto); hace falta para renovar el permiso sin preguntar
+      EXPO_APPLE_TEAM_ID: 6DYJPN6WKW
+      EXPO_APPLE_TEAM_TYPE: INDIVIDUAL

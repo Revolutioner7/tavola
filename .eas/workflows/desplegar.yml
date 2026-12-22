@@ -30,6 +30,10 @@ jobs:
       profile: preview
       # Añade a la app los iPhone nuevos registrados en Expo (usa la clave de App Store Connect del proyecto)
       refresh_ad_hoc_provisioning_profile: true
+    env:
+      # Equipo de Apple de Rodrigo (no es secreto); hace falta para renovar el permiso sin preguntar
+      EXPO_APPLE_TEAM_ID: 6DYJPN6WKW
+      EXPO_APPLE_TEAM_TYPE: INDIVIDUAL
   publish_ios_update:
     name: Enviar actualización por el aire
     needs: [get_ios_build]
